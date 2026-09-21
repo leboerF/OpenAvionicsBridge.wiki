@@ -28,30 +28,6 @@ WinWing MCDU
 
 For the F70/F100 implementation, the display source is the aircraft WASM runtime memory. The bridge does not use OCR or screenshots.
 
-## Documentation
-
-### For users
-
-- [Installation and Quick Start](INSTALLATION-AND-QUICK-START.md)  
-  Requirements, first launch, normal start order and GUI status information.
-
-- [Compatibility and Testing](COMPATIBILITY-AND-TESTING.md)  
-  Supported aircraft/builds, verified vs runtime-validated builds, and how to report a new compatible system.
-
-- [Troubleshooting](TROUBLESHOOTING.md)  
-  Common problems with MSFS detection, aircraft detection, MobiFlight, permissions and compatibility reports.
-
-### For developers
-
-- [Technical Architecture](TECHNICAL-ARCHITECTURE.md)  
-  Detailed explanation of process discovery, PE export scanning, WASM linear memory, CDU reconstruction and WebSocket serialization.
-
-- [Architecture Overview](ARCHITECTURE.md)  
-  High-level separation between simulator access, aircraft adapters, profiles, the normalized display model and output transports.
-
-- [Adding Aircraft Support](ADDING-AIRCRAFT.md)  
-  How to add another build, another aircraft using the existing WASM adapter, or a completely new acquisition adapter.
-
 ## Current support status
 
 | Aircraft | Simulator | Status |
